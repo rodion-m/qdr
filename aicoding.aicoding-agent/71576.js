@@ -1,0 +1,1 @@
+module.exports = require(/*webcrack:missing*/"./string_decoder.js");

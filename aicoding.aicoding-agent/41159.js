@@ -1,0 +1,1 @@
+module.exports = require("./73837.js").deprecate;

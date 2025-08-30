@@ -1,0 +1,53 @@
+var n;
+var r;
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.CompletionDisposeType = exports.StatEventType = undefined;
+(function (e) {
+  e.CMD_TRIGGER_TYPE_METHOD = "chat-trigger-method";
+  e.CMD_TRIGGER_TYPE_RIGHT_CLICK = "chat-trigger-right-click";
+  e.CMD_TRIGGER_TYPE_QUICK_BUTTON = "chat-trigger-quick-button";
+  e.CMD_TRIGGER_TYPE_ASK_PANEL = "chat-trigger-ask-panel";
+  e.CMD_TRIGGER_TYPE_CMD = "chat-trigger-command";
+  e.CMD_CODE_PROBLEM_SOLVE = "chat-trigger-problem-panel";
+  e.CHAT_TRIGGER_FREE_INPUT = "chat-free-input";
+  e.CHAT_TRIGGER_QUICK_ASK = "chat-trigger-quick-ask";
+  e.COMMON_COMMAND_CHAT_TRIGGER_TYPE = "chat-trigger-command-vscode";
+  e.INLINE_COMPLETION_TRIGGER_TYPE = "code-inline-completion-trigger";
+  e.INLINE_COMPLETION_DISPOSE_TYPE = "code-inline-completion-dispose";
+  e.INLINE_COMPLETION_ACCEPT_TYPE = "code-inline-completion-accept";
+  e.INLINE_EDIT_TRIGGER_TYPE = "code-inline-edit-trigger";
+  e.INLINE_EDIT_ACCEPT_TYPE = "code-inline-edit-accept";
+  e.INLINE_EDIT_DISPOSE_TYPE = "code-inline-edit-dispose";
+  e.CHAT_STOP_TYPE = "chat-generate-stop";
+  e.CHAT_STOP_QUEUE = "chat-queue-stop";
+  e.CHAT_BUTTON_COPY_TYPE = "chat-code-copy";
+  e.KEY_COPY_TYPE = "chat-code-copy-manual";
+  e.CHAT_BUTTON_INSERT_TYPE = "chat-code-insert";
+  e.CHAT_BUTTON_DIFF_TYPE = "chat-code-diff";
+  e.CHAT_BUTTON_SAVE_FILE_TYPE = "chat-code-newfile";
+  e.TEXT_CHANGE_EVENT_TYPE = "text-change-event";
+  e.CODE_INLINE_COMPLETION_STREAM_SWITCH = "code-inline-completion-stream-switch";
+  e.COMMIT_MESSAGE_TRIGGER = "commit-message-trigger";
+  e.COMMIT_MESSAGE_STOP = "commit-message-stop";
+  e.CHAT_ANSWER_CODE_LIKE = "chat-answer-code-like";
+  e.CHAT_ANSWER_CODE_DISLIKE = "chat-answer-code-dislike";
+  e.CHAT_NEW_SESSION = "chat-click-new-session";
+  e.CHAT_HISTORY_LIST = "chat-history-session";
+  e.CHAT_HISTORY_RECOVER = "chat-recover-session";
+  e.CHAT_PREVIEW_RESULT = "chat-preview-result";
+  e.CHAT_DELETE = "chat-delete";
+  e.CHAT_EXPORT = "chat-export";
+  e.CHAT_CODE_EXPAND = "chat-code-expand";
+  e.CHAT_CODE_COLLAPSE = "chat-code-collapse";
+  e.ChangeChatMode = "change-chat-mode";
+})(n || (exports.StatEventType = n = {}));
+(function (e) {
+  e.CancellationRequested = "cancellation-requested";
+  e.UserDispose = "user-dispose";
+  e.EmptyResult = "empty-result";
+  e.RequestIdChanged = "request-id-changed";
+  e.ReportInFinish = "report-in-finish";
+  e.ToggleCompletion = "toggle-completion";
+})(r || (exports.CompletionDisposeType = r = {}));
